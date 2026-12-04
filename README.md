@@ -49,7 +49,7 @@ $$\Delta\Phi_{\mathrm{Solar}}(n) = \Delta\phi_{P_1}(n) + \Delta\phi_{P_2}(n) + \
 * **上段パネル：** $A_4$ リワインド種子から $F_4$ （ $24$ ）、 $E_8$ （ $240$ ）を経て、大域的な $C_{720}$ ゼロ残差閉包へ至る4段階の代数展開。
 * **下段パネル：** 全 $720$ 離散巡回ステップにわたって、各サブシステムの位相残差（ $\Delta\phi_{P_1}, \Delta\phi_{P_2}, \Delta\phi_{A_4}$ ）が厳密に相殺し合い $\sum \Delta\phi_k = 0$ を保つ様子。
 
-### Physical & Algebraic Interpretation of the Phase-Residue Polarity ($+$, $0$, $-$) / 位相残差の極性（$+$, $0$, $-$）に関する代数的・現象的解釈
+### Physical & Algebraic Interpretation of the Phase-Residue Polarity ($+$, $0$, $-$) / 位相残差の極性（ $+$, $0$, $-$ ）に関する代数的・現象的解釈
 
 * **Positive Half-Wave ($\Delta\phi > 0$ — Observable Phenomena in $P_1$):**  
   Represents the manifest physical phenomena perceived by an observer within the projected space $P_1$. In the Solar System, positive phase advances correspond to observable orbital modulations—such as perihelion precession, eccentricity oscillations, and periodic solar-cycle activity—that emerge locally when a subsystem temporarily leads the base cyclic frame.
@@ -58,12 +58,12 @@ $$\Delta\Phi_{\mathrm{Solar}}(n) = \Delta\phi_{P_1}(n) + \Delta\phi_{P_2}(n) + \
 * **Zero Axis ($\sum \Delta\phi_k = 0$ — Invariant Conservation at the Projection Source):**  
   Demonstrates that all observable phenomena ($+$) and their conjugate absorptions ($-$) sum strictly to zero at every discrete step $n \in C_{720}$, converging simultaneously to a single node at the $240$-step $E_8$ root checkpoints ($n = 240, 480, 720$). Observable reality consists solely of the local $+$-side half-wave sliced from a globally zero-residue algebraic diagram.
 
-* **正の半波（$\Delta\phi > 0$ ： $P_1$ 側における観測可能な顕在現象）：**  
+* **正の半波（ $\Delta\phi > 0$ ： $P_1$ 側における観測可能な顕在現象）：**  
   射影先 $P_1$ の内部にいる観測者にとって「物理現象」として知覚される正の自由度を表す。太陽系においては、各サブシステムが基本巡回フレームに対して局所的に位相を進めることで立ち現れる、近日点移動・軌道離心率の周期的変調・太陽周期活動などの観測可能な軌道・エネルギー変動に対応する。
-* **負の半波（$\Delta\phi < 0$ ： $P_2$ および $A_4$ による共役相殺・吸収）：**  
-  直交補空間 $P_2$（外側巨大惑星シェル）および $A_4$ 重心緩衝器が引き受ける逆位相の補償（引き戻し・リワインド吸収）を表す。従来の計量力学が「重力摂動」と呼ぶものの正体は、正の側（$+$）に生じた $P_1$ の揺らぎを打ち消すために負の側（$-$）で同時に働いている共役位相の補償作用である。
-* **ゼロ軸（$\sum \Delta\phi_k = 0$ ： 射影元における大域的不変保存則）：**  
-  すべての顕在現象（$+$）とその共役吸収（$-$）が $C_{720}$ のあらゆる離散ステップにおいて厳密に相殺して総和ゼロを保ち、さらに $240$ ステップごとの $E_8$ ルートチェックポイント（$n = 240, 480, 720$）で全自由度が一点（ゼロ）へ同時収束することを示す。私たちが「現象」として観測しているものは、大域的に位相残差ゼロに閉じたルートダイヤグラムから局所的に切り出された $+$ 側の半波に他ならない。
+* **負の半波（ $\Delta\phi < 0$ ： $P_2$ および $A_4$ による共役相殺・吸収）：**  
+  直交補空間 $P_2$ （外側巨大惑星シェル）および $A_4$ 重心緩衝器が引き受ける逆位相の補償（引き戻し・リワインド吸収）を表す。従来の計量力学が「重力摂動」と呼ぶものの正体は、正の側（ $+$ ）に生じた $P_1$ の揺らぎを打ち消すために負の側（ $-$ ）で同時に働いている共役位相の補償作用である。
+* **ゼロ軸（ $\sum \Delta\phi_k = 0$ ： 射影元における大域的不変保存則）：**  
+  すべての顕在現象（ $+$ ）とその共役吸収（ $-$ ）が $C_{720}$ のあらゆる離散ステップにおいて厳密に相殺して総和ゼロを保ち、さらに $240$ ステップごとの $E_8$ ルートチェックポイント（ $n = 240, 480, 720$ ）で全自由度が一点（ゼロ）へ同時収束することを示す。私たちが「現象」として観測しているものは、大域的に位相残差ゼロに閉じたルートダイヤグラムから局所的に切り出された $+$ 側の半波に他ならない。
 
 ---
 
