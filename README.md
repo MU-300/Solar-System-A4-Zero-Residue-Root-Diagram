@@ -66,6 +66,35 @@ $$\Delta\Phi_{\mathrm{Solar}}(n) = \Delta\phi_{P_1}(n) + \Delta\phi_{P_2}(n) + \
 * **ゼロ軸（ $\sum \Delta\phi_k = 0$ ： 射影元における大域的不変保存則）：**  
   すべての顕在現象（ $+$ ）とその共役吸収（ $-$ ）が $C_{720}$ のあらゆる離散ステップにおいて厳密に相殺して総和ゼロを保ち、さらに $240$ ステップごとの $E_8$ ルートチェックポイント（ $n = 240, 480, 720$ ）で全自由度が一点（ゼロ）へ同時収束することを示す。私たちが「現象」として観測しているものは、大域的に位相残差ゼロに閉じたルートダイヤグラムから局所的に切り出された $+$ 側の半波に他ならない。
 
+## 4. Visual Verification of Mercury's Perihelion Shift: Intrinsic $C_{10}$ Incommensurability
+## 4. 水星近日点移動の可視化による検証：純粋 $C_{10}$ 離散ステップの非整合性
+
+* **English:**
+  Visualizing the orbital projection strictly through discrete $C_{10}$ cyclic stepping demonstrates that Mercury's perihelion shift emerges purely from the intrinsic incommensurability between $C_{10}$ and the golden ratio $\phi$, without requiring continuous spacetime curvature metrics or external holonomy shifts.
+
+  1. **Intrinsic Incommensurability ($C_{10}$ and $\phi$):** Because the foundational frame rate $C_{10}$ is tied to fivefold/tenfold non-crystalline symmetry involving the golden ratio $\phi$, a single 10-step cycle does not close onto the exact same projection coordinate.
+  2. **Purely Discrete Phase Accumulation:** Each cycle marker ($k = 0, 10, 20, \dots$) shifts counterclockwise across the dimensionless orthogonal projection plane $(P_1, P_2)$ purely through discrete phase jumps, with no external offset added.
+
+* **日本語：**
+  純粋な離散巡回ステップ  $C{10}$  のみによる軌道射影の可視化により、連続時空の曲率計量や外付けのホロノミー・シフトを用いずとも、 $C_{10}$  と黄金比 $\phi$ の本質的な非整合性だけで水星の近日点移動が生じることを検証する。
+
+  1. **本質的な非整合性（ $C_{10}$ と黄金比 $\phi$ ）：** 基準フレームレート $C_{10}$ は黄金比 $\phi$ を伴う5重／10重の非結晶対称性に紐づくため、1巡回（10ステップ）を終えても元の射影座標へ完全には閉じない。
+  2. **純粋な離散位相の蓄積：** 無次元直交射影平面 $(P_1, P_2)$ 上において、各サイクルの基準点（ $k = 0, 10, 20, \dots$ ）は外付けのオフセットなしで、離散位相跳躍の蓄積のみによって反時計回りへシフトする。
+
+![Pure C10 Discrete Precession](mercury_pure_c10_precession.png)
+
+> **Note on Discrete Visualization / 離散描画に関する注記:**  
+> This simulation plots strictly discrete phase jumps on the cyclic step $C_{10}$ without continuous trajectory interpolation or external holonomy shifts, directly reflecting the metric-free, discrete-time premise of the model.  
+> 本シミュレーションは連続的な軌道補間や外付けのホロノミー・シフトを一切行わず、純粋な離散巡回ステップ $C_{10}$ 上の位相跳躍のみを点群として直接描画しており、本モデルの非計量・離散ステップの前提を厳密に反映しています。
+
+* **Discrete $C_{10}$ Steps (Circles):** 120 frames representing 12 cycles of $C_{10}$ (10 discrete steps per cycle).
+* **Perihelion Shift (Diamonds, $k = 0, 10, 20\dots$):** Starting from the right (purple, $k=0$), each subsequent $C_{10}$ cycle shifts counterclockwise (purple $\to$ pink $\to$ orange $\to$ yellow).
+* **Origin (Star):** Reference center (Zero-Seat) in the dimensionless orthogonal projection plane $(P_1, P_2)$.
+
+* **離散 $C_{10}$ ステップ（円点）：** $C_{10}$ の12巡回（1周＝10離散ステップ、計120フレーム）を表します。
+* **近日点移動（菱形マーカー, $k = 0, 10, 20\dots$）：** 右端の紫（ $k=0$ ）を起点に、1巡回ごとに反時計回り（紫 → ピンク → 橙 → 黄）へ離散シフトしています。
+* **原点（星印）：** 無次元直交射影平面 $(P_1, P_2)$ における基準点（ゼロ座）です。
+
 ---
 
 ## License / ライセンス
