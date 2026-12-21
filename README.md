@@ -1,10 +1,11 @@
 # The Solar System as a Self-Synchronizing Root Diagram from $A_4$: Global Zero-Residue Closure over $C_{720}$
 # $A_4$ を起点とする自己同期ルートダイヤグラムとしての太陽系： $C_{720}$ における大域的位相残差ゼロ閉包
 
-**Author:** Moriaki Mizuno (MU-300)  
-**License:** CC0 1.0 Universal (Public Domain)  
-**Parent Monograph:** [*Principal Ideal Cosmology*](https://mu-300.github.io/Principal-Ideal-Cosmology-EN/) / [『単項イデアルによる数理モデル宇宙論』](https://mu-300.github.io/Principal-Ideal-Cosmology/)  
-**Related Whitepapers:** [`Solar-System-Orthogonal-Projection-Architecture`](https://github.com/MU-300/Solar-System-Orthogonal-Projection-Architecture) / [`Discrete-Asteroid-Belt-Kirkwood-Gaps`](https://github.com/MU-300/Discrete-Asteroid-Belt-Kirkwood-Gaps) / [`Solar-Projection-Source-Phase-Absorption`](https://github.com/MU-300/Solar-Projection-Source-Phase-Absorption)
+* **Author:** Moriaki Mizuno
+* [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25478882.svg)](https://doi.org/10.5281/zenodo.25478882)
+* **License:** CC0 1.0 Universal (Public Domain)  
+* **Parent Monograph:** [*Principal Ideal Cosmology*](https://mu-300.github.io/Principal-Ideal-Cosmology-EN/) / [『単項イデアルによる数理モデル宇宙論』](https://mu-300.github.io/Principal-Ideal-Cosmology/)  
+* **Related Whitepapers:** [`Solar-System-Orthogonal-Projection-Architecture`](https://github.com/MU-300/Solar-System-Orthogonal-Projection-Architecture) / [`Discrete-Asteroid-Belt-Kirkwood-Gaps`](https://github.com/MU-300/Discrete-Asteroid-Belt-Kirkwood-Gaps) / [`Solar-Projection-Source-Phase-Absorption`](https://github.com/MU-300/Solar-Projection-Source-Phase-Absorption)
 
 ---
 
